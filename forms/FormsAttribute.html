@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormsAttribute</title>
+</head>
+<body>
+    <form action="https://www.facebook.com/login" target="_blank">
+        <table style="border: 1px solid black;">
+            <thead>
+                <!--first row-->
+                <tr>
+                    <th style="color: orange; background-color: black; font-size: 50px; colspan="4">FormsAttribute</th>
+                </tr>
+            </thead>
+            <tbody style="text-align:center;">
+                <!--first row-->
+                <tr>
+                    <td><label style="font-size: 25px;" for="Username_input_field">Username</label></td>
+                      <td colspan="3"><input style="font-size: 25px;" type="text" name="Username" id="Username_input_field"></td>
+                    </tr>
+                     <!--second row-->
+                    <tr>
+                        <td><label style="font-size: 25px; for="Username_input_field">Password</label></td>
+                          <td colspan="3"><input style="font-size: 25px;" type="password" name="password_input_field"></td> 
+                       </tr>
+                       <!--third row-->
+                        <tr>
+                            <td><input style="border-radius: 20px; cursor: pointer; color: white; background-color: black; outline: none; border: none;font-size: 30px;" type="submit" value="login"></td>
+                            <td><input syle="width:30px;" type="image" src="../../assets/images/powerbutton.png" alt="powerbuttonimages"></td>
+                            <td><a href="https://www.facebook.com/signup" target="_blank"><input style="border-radius: 20px; cursor: pointer; color: white; background-color: black; outline: none;border: none;font-size: 30px;"type="button" value="signup"></a></td>
+                        <td><input style="border-radius: 20px; cursor: pointer; color: white; background-color: black; outline: none;border: none;font-size: 30px;" type="reset" value="cancel"></td>
+                    </tr>
+                    </tr>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+</body>
+</html>
